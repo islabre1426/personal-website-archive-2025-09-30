@@ -1,6 +1,14 @@
 # Personal Website
 My Personal Website. Currently deploy to Neocities.
 
+## Dependencies
+- `make`.
+- Shell utilities.
+- `prettier`: For formatting HTML output.
+- `entr`: For rebuilding website on file changes.
+- `neocities`: For deploying to Neocities.
+- `git`: For committing source code.
+
 ## Credit
 - [Karl's `make` as SSG](https://www.karl.berlin/static-site.html): Inspiration.
 

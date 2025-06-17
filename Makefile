@@ -2,12 +2,7 @@ build: $(patsubst source/%,build/%,$(shell find source -type f))
 
 build/%.html: source/%.html header.html footer.html Makefile
 	@mkdir -p $(dir $@)
-	TITLE="$$(sed -nE "s|^[[:space:]]+<h1>(.*)</h1>$$|\1|p" $<)";\
-		  sed "s/{{TITLE}}/$$TITLE/" header.html | cat - $< footer.html > $@
-
-build/index.html: source/index.html header.html footer.html Makefile
-	@mkdir -p $(dir $@)
-	sh update-home.sh
+	sh build_html.sh $< | prettier --parser html > $@
 
 build/%: source/%
 	cp $< $@
@@ -28,4 +23,4 @@ deploy:
 	git commit
 	git push
 
-.PHONY: build serve watch clean
+.PHONY: build serve watch clean deploy

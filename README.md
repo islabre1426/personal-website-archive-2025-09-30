@@ -14,4 +14,4 @@ My Personal Website. Currently deploy to Neocities.
 
 ## License
 - Source code is under [MIT License](./LICENSE).
-- Digital media (videos, pictures, etc.), unless stated otherwise, are under [CC BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/).
+- Content of the site, unless stated otherwise, is under [CC BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/).

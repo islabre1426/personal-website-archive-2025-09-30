@@ -3,3 +3,11 @@ body {
     max-width: 50em;
     margin: 1em auto;
 }
+
+code, kbd {
+    /* Proper rendering of monospaced font */
+    font-family: monospace, monospace;
+
+    border: 0.1em solid;
+    padding: 0.125em;
+}

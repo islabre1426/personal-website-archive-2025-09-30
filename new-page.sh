@@ -31,8 +31,7 @@ dest="$path/$title_url"
 
 front_matter="\
 <h1>$title</h1>
-<time datetime=\"$date\">$date</time>
-"
+<time datetime=\"$date\">$date</time>"
 
 mkdir -p "$dest"
 

@@ -8,6 +8,7 @@ My Personal Website. Currently deploy to Neocities.
 - `entr`: For rebuilding website on file changes.
 - `neocities`: For deploying to Neocities.
 - `git`: For committing source code.
+- `python`: For serving website over localhost.
 
 ## Credit
 - [Karl's `make` as SSG](https://www.karl.berlin/static-site.html): Inspiration.

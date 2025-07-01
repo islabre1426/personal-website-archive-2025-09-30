@@ -6,7 +6,7 @@ My Personal Website. Currently deploy to Neocities.
 - Shell utilities.
 - `prettier`: For formatting HTML output.
 - `entr`: For rebuilding website on file changes.
-- `neocities`: For deploying to Neocities.
+- `curl`: For uploading build to Neocities.
 - `git`: For committing source code.
 - `python`: For serving website over localhost.
 

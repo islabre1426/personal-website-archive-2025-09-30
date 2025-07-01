@@ -2,8 +2,8 @@
 
 set -eu
 
-header="header.html"
-footer="footer.html"
+header="templates/header.html"
+footer="templates/footer.html"
 tab="$(printf "\t")"
 
 page_title() {

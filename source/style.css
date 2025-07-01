@@ -4,10 +4,17 @@ body {
     margin: 1em auto;
 }
 
-code, kbd {
+pre, pre > code, :not(pre) > code, kbd {
     /* Proper rendering of monospaced font */
     font-family: monospace, monospace;
+}
 
+pre {
+    border: 1px solid;
+    padding: 0.5em;
+}
+
+:not(pre) > code, kbd {
     border: 0.1em solid;
     padding: 0.125em;
 }

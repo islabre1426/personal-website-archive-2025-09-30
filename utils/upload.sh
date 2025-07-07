@@ -35,8 +35,7 @@ BUILD="$(find "$BUILD_PATH" -type f)"
 
 for path in $BUILD; do
     name="$(echo "$path" | sed "s|build||")"
-    curl_args="-s -u \"$AUTH\" -F \"${name}=@${path}\" \"$UPLOAD_URL\""
 
     printf "Uploading %s to Neocities...\n" "$path"
-    curl $curl_args
+    curl -s -u "$AUTH" -F "${name}=@${path}" "$UPLOAD_URL"
 done

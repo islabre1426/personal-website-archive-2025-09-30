@@ -13,7 +13,7 @@ page_title() {
 posts_list() {
     posts_path="source/posts"
   
-    for post in $(find "$posts_path" -type f); do
+    for post in $(find "$posts_path" -type f -name "*.html"); do
         post_title="$(page_title "$post")"
         post_date="$(sed -nE "s|^<time .*>(.*)</time>$|\1|p" "$post")"
         post_path="$(echo "$post" | sed -E "s/source(.*)index.html/\1/")"

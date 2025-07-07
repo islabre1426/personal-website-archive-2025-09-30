@@ -18,3 +18,16 @@ pre {
     border: 0.1em solid;
     padding: 0.125em;
 }
+
+img {
+    max-width: 100%;
+}
+
+figure {
+    text-align: center;
+}
+
+blockquote {
+    border-left: 0.25em solid;
+    padding-left: 0.75em;
+}

@@ -2,20 +2,20 @@ body {
     font: 100%/1.5 sans-serif;
     max-width: 50em;
     margin: 1em auto;
+    padding: 0 0.5em;
 }
 
-pre, pre > code, :not(pre) > code, kbd {
-    /* Proper rendering of monospaced font */
+/* pre, pre > code, :not(pre) > code, kbd {
     font-family: monospace, monospace;
-}
+} */
 
 pre {
-    border: 1px solid;
+    /* border: 1px solid; */
     padding: 0.5em;
 }
 
 :not(pre) > code, kbd {
-    border: 0.1em solid;
+    /* border: 0.1em solid; */
     padding: 0.125em;
 }
 

@@ -1,8 +1,22 @@
 default:
   image: node:lts-jod
+  before_script:
+    - npm install
+  cache:
+    paths:
+      - vendor/
 
 create-pages:
+  stage: deploy
   script:
-    - npm install
     - npx @11ty/eleventy
   pages: true
+  environment: production
+
+test:
+  stage: test
+  script:
+    - npx @11ty/eleventy --output=test
+  artifacts:
+    paths:
+      - test

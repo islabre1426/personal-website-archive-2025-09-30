@@ -14,9 +14,15 @@ const newPage = (title, path) => {
     const titleUrl = slugify(title);
     const dest = nodePath.join(path, `${titleUrl}.html`);
 
+    const today = new Date();
+    const currentMonth = `${today.getMonth() + 1}`.padStart(2, '0');
+    
+    const date = `${today.getFullYear()}-${currentMonth}-${today.getDate()}`;
+
     const frontMatter = `\
 ---
 title: ${title}
+date: ${date}
 ---
 
 `;
@@ -58,7 +64,7 @@ Options:
 
 Examples:
     node new-page.js
-        Create a webpage titled '${defaultConfig.title}' under ${defaultConfig.path}
+        Create a webpage titled '${defaultConfig.title}' under ${nodePath.join(defaultConfig.path, 'draft.html')}
 
     node new-page.js -t Home -p ${nodePath.join('source', 'pages')}
         Create a webpage titled 'Home' under ${nodePath.join('source', 'pages', 'home.html')}

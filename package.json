@@ -1,0 +1,19 @@
+{
+  "name": "personal-website",
+  "version": "1.0.0",
+  "description": "The personal website of Islabre.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://codeberg.org/islabre/Personal-Website.git"
+  },
+  "keywords": [],
+  "author": "Islabre",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "@sindresorhus/slugify": "^2.2.1",
+    "minimist": "^1.2.8"
+  }
+}

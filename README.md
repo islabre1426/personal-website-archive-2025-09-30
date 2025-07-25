@@ -1,18 +1,20 @@
 # Personal Website
-My Personal Website. Currently deploy to Neocities.
+The personal website of Islabre.
+
+Built via [11ty](https://www.11ty.dev/) and deploy to Gitlab CI.
 
 ## Dependencies
-- `make`.
-- Shell utilities.
-- `prettier`: For formatting HTML output.
-- `entr`: For rebuilding website on file changes.
-- `curl`: For uploading build to Neocities.
-- `git`: For committing source code.
-- `python`: For serving website over localhost.
+- NodeJS
+- npm
+- git (of course!)
+
+## Preparation
+- Clone this repo and change directory into it
+- Run `npm install`
 
 ## Credit
-- [Karl's `make` as SSG](https://www.karl.berlin/static-site.html): Inspiration.
+- [11ty](https://www.11ty.dev/): For awesome Static Site Generator
 
 ## License
-- Source code is under [MIT License](./LICENSE).
-- Content of the site, unless stated otherwise, is under [CC BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/).
+- Source code is under [MIT License](./LICENSE)
+- Content of the site, unless stated otherwise, is under [CC BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/)

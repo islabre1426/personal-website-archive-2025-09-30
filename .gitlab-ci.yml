@@ -1,0 +1,8 @@
+default:
+  image: node:lts-jod
+
+create-pages:
+  script:
+    - npm install
+    - npx @11ty/eleventy
+  pages: true

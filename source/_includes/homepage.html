@@ -1,0 +1,9 @@
+{% extends 'page.html' %}
+{% block main %}
+    {{ super() }}
+    <ul>
+    {% for post in collections.post | reverse %}
+        <li><time datetime="{{ post.page.date.toISOString() }}">{{ post.page.date.toDateString() }}</time> - <a href="{{ post.page.url }}">{{ post.data.title }}</a></li>
+    {% endfor %}
+    </ul>
+{% endblock %}

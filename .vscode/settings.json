@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "*.html": "njk"
+    },
+    "emmet.includeLanguages": {
+        "njk": "html"
+    },
+    "vsicons.associations.files": [
+        { "icon": "nunjucks", "extensions": ["njk"], "format": "svg" },
+        { "icon": "html", "extensions": ["html"], "format": "svg" },
+    ],
+}

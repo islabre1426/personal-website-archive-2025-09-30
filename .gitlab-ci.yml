@@ -4,19 +4,9 @@ default:
     - npm install
   cache:
     paths:
-      - vendor/
+      - node_modules/
 
 create-pages:
-  stage: deploy
   script:
     - npx @11ty/eleventy
   pages: true
-  environment: production
-
-test:
-  stage: test
-  script:
-    - npx @11ty/eleventy --output=test
-  artifacts:
-    paths:
-      - test

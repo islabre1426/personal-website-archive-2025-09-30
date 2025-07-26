@@ -14,15 +14,12 @@ const newPage = (title, path) => {
     const titleUrl = slugify(title);
     const dest = nodePath.join(path, `${titleUrl}.html`);
 
-    const today = new Date();
-    const currentMonth = `${today.getMonth() + 1}`.padStart(2, '0');
-    
-    const date = `${today.getFullYear()}-${currentMonth}-${today.getDate()}`;
+    const today = new Date().toISOString();
 
     const frontMatter = `\
 ---
 title: ${title}
-date: ${date}
+date: ${today}
 ---
 
 `;

@@ -13,7 +13,9 @@
   "type": "module",
   "dependencies": {
     "@11ty/eleventy": "^3.1.2",
+    "@11ty/eleventy-plugin-rss": "^2.0.4",
     "@sindresorhus/slugify": "^2.2.1",
-    "minimist": "^1.2.8"
+    "minimist": "^1.2.8",
+    "prettier": "^3.6.2"
   }
 }

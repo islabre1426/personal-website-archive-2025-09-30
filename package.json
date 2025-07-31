@@ -18,6 +18,7 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
+    "build": "npx @11ty/eleventy",
     "serve": "npx @11ty/eleventy --serve"
   },
   "dependencies": {

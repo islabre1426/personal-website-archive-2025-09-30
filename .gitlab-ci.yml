@@ -9,5 +9,5 @@ default:
 create-pages:
   stage: deploy
   script:
-    - npx @11ty/eleventy
+    - npm run build
   pages: true

@@ -7,6 +7,7 @@ default:
       - node_modules/
 
 create-pages:
+  stage: deploy
   script:
     - npx @11ty/eleventy
   pages: true

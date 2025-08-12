@@ -1,5 +1,7 @@
 import * as prettier from 'prettier';
 import { feedPlugin } from '@11ty/eleventy-plugin-rss';
+import markdownIt from 'markdown-it';
+import markdownItFootnote from 'markdown-it-footnote';
 
 const srcDir = 'source';
 
@@ -42,7 +44,15 @@ export default async function(eleventyConfig) {
                 email: 'islabre1426@proton.me'
             },
         },
-    })
+    });
+
+    const mdOptions = {
+        linkify: true,
+    };
+
+    eleventyConfig.setLibrary('md', markdownIt(mdOptions));
+
+    eleventyConfig.amendLibrary('md', (mdLib) => mdLib.use(markdownItFootnote));
 };
 
 export const config = {
@@ -50,5 +60,6 @@ export const config = {
         input: srcDir,
         output: 'public',
     },
-    htmlTemplateEngine: "njk",
+    htmlTemplateEngine: 'njk',
+    markdownTemplateEngine: 'njk',
 };

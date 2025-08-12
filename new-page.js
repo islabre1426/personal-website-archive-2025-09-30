@@ -12,7 +12,7 @@ const defaultConfig = {
 
 const newPage = (title, path) => {
     const titleUrl = slugify(title);
-    const dest = nodePath.join(path, `${titleUrl}.html`);
+    const dest = nodePath.join(path, `${titleUrl}.md`);
 
     const today = new Date().toISOString();
 

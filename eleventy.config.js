@@ -47,6 +47,7 @@ export default async function(eleventyConfig) {
     });
 
     const mdOptions = {
+        html: true,
         linkify: true,
     };
 

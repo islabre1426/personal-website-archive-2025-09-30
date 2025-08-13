@@ -4,6 +4,6 @@ layout: homepage.html
 permalink: /
 ---
 
-<p>Thought about tech and life.</p>
+Thought about tech and life.
 
-<h2>Posts</h2>
+## Posts

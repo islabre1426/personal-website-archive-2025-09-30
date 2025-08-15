@@ -1,5 +1,8 @@
 import * as prettier from 'prettier';
+
 import { feedPlugin } from '@11ty/eleventy-plugin-rss';
+import EleventyPluginRobotsTxt from 'eleventy-plugin-robotstxt';
+
 import markdownIt from 'markdown-it';
 import markdownItFootnote from 'markdown-it-footnote';
 
@@ -45,6 +48,12 @@ export default async function(eleventyConfig) {
             },
         },
     });
+
+    const robotsTxtOptions = {
+        shouldBlockAIRobots: true,
+    };
+
+    eleventyConfig.addPlugin(EleventyPluginRobotsTxt, robotsTxtOptions);
 
     const mdOptions = {
         html: true,

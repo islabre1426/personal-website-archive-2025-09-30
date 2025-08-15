@@ -49,18 +49,14 @@ export default async function(eleventyConfig) {
         },
     });
 
-    const robotsTxtOptions = {
+    eleventyConfig.addPlugin(EleventyPluginRobotsTxt, {
         shouldBlockAIRobots: true,
-    };
+    });
 
-    eleventyConfig.addPlugin(EleventyPluginRobotsTxt, robotsTxtOptions);
-
-    const mdOptions = {
+    eleventyConfig.setLibrary('md', markdownIt({
         html: true,
         linkify: true,
-    };
-
-    eleventyConfig.setLibrary('md', markdownIt(mdOptions));
+    }));
 
     eleventyConfig.amendLibrary('md', (mdLib) => mdLib.use(markdownItFootnote));
 };

@@ -1,6 +1,6 @@
-import nodeProcess from 'node:process';
-import nodePath from 'node:path';
 import nodeFs from 'node:fs';
+import nodePath from 'node:path';
+import nodeProcess from 'node:process';
 
 import minimist from 'minimist';
 import slugify from '@sindresorhus/slugify';

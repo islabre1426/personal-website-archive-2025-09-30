@@ -2,7 +2,7 @@
 title: AI
 ---
 
-This page describes how I use generative AI in my life. This idea comes from Damola Morenikeji's /ai Manifesto[^1].
+This page describes how I use generative AI in my life. This idea comes from Damola Morenikeji's /ai Manifesto^[https://www.bydamo.la/p/ai-manifesto].
 
 ## Writing blog
 I don't use AI for blog ideas. They come from real-life occurrance, and I write what I want to write.
@@ -16,5 +16,3 @@ The reason is that I want to understand what I'm doing, which is only possible b
 
 ## Searching
 I haven't used AI as my search engine. I'm used to the old-school way of finding information.
-
-[^1]: https://www.bydamo.la/p/ai-manifesto

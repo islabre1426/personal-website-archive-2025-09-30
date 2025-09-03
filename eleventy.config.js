@@ -1,7 +1,6 @@
 import * as prettier from 'prettier';
 
 import { feedPlugin } from '@11ty/eleventy-plugin-rss';
-import EleventyPluginRobotsTxt from 'eleventy-plugin-robotstxt';
 
 import markdownIt from 'markdown-it';
 import markdownItFootnote from 'markdown-it-footnote';
@@ -14,6 +13,7 @@ export default async function(eleventyConfig) {
     const passthroughDirs = [
         { [`${staticDir}/css`]: 'css' },
         { [`${staticDir}/images`]: 'images' },
+        { [`${staticDir}/logos`]: 'logos' },
     ];
 
     passthroughDirs.forEach((dir) => {
@@ -47,10 +47,6 @@ export default async function(eleventyConfig) {
                 email: 'islabre1426@proton.me'
             },
         },
-    });
-
-    eleventyConfig.addPlugin(EleventyPluginRobotsTxt, {
-        shouldBlockAIRobots: true,
     });
 
     eleventyConfig.setLibrary('md', markdownIt({
